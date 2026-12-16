@@ -1,0 +1,5 @@
+{
+  "name": "tickwyn",
+  "version": "0.1.0",
+  "description": "Tickwyn by Braivex: automatic per-turn AI working time for Gemini CLI. Local only: no prompts stored, no network calls."
+}
